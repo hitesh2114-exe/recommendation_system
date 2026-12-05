@@ -1,0 +1,51 @@
+
+# ==================================
+# Node.js dependencies
+# ==================================
+**/node_modules/
+
+# ==================================
+# Frontend build files
+# ==================================
+frontend/build/
+
+# ==================================
+# Python virtual environment
+# ==================================
+recommendation-engine/.venv/
+recommendation-engine/venv/
+
+# Python cache files
+**/__pycache__/
+*.py[cod]
+
+# ==================================
+# Environment variables
+# ==================================
+.env
+.env.*
+!.env.example
+
+# ==================================
+# IDE and editor files
+# ==================================
+.vscode/
+.idea/
+
+# ==================================
+# Operating system files
+# ==================================
+.DS_Store
+Thumbs.db
+
+# ==================================
+# Logs
+# ==================================
+*.log
+npm-debug.log*
+
+# ==================================
+# Temporary files
+# ==================================
+*.tmp
+*.swp
