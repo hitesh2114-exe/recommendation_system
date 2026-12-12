@@ -15,6 +15,15 @@ products.xlsx             Original product source
 
 The workbook columns are `product_id`, `name`, `product_type`, `description`, `category`, `sub_category`, `brand`, `tags`, `color`, `price`, `mrp`, `discount_percent`, `rating`, `review_count`, `stock`, `is_bestseller`, `added_date`, and `image_url`. Browsing includes the source catalog as provided. Out-of-stock items are excluded from recommendations.
 
+## Deployed services
+
+- Storefront: [https://recommendation-system-w5m5.onrender.com/](https://recommendation-system-w5m5.onrender.com/)
+- Recommendation engine health: [https://recommendation-engine-2wzo.onrender.com/health](https://recommendation-engine-2wzo.onrender.com/health)
+- Example recommendation response: [https://recommendation-engine-2wzo.onrender.com/recommend/P1174?limit=5](https://recommendation-engine-2wzo.onrender.com/recommend/P1174?limit=5)
+- Backend health: [https://recommendation-system-backend-7lc7.onrender.com/health](https://recommendation-system-backend-7lc7.onrender.com/health)
+- Product catalog API: [https://recommendation-system-backend-7lc7.onrender.com/api/products](https://recommendation-system-backend-7lc7.onrender.com/api/products)
+- Backend recommendations API: [https://recommendation-system-backend-7lc7.onrender.com/api/recommendations/P1174](https://recommendation-system-backend-7lc7.onrender.com/api/recommendations/P1174)
+
 ## Run locally
 
 Requirements: Node.js 18+ and Python 3.10+.
