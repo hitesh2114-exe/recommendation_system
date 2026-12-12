@@ -137,7 +137,8 @@ app.get("/api/recommendations/:id", async (req, res) => {
   try {
     const response = await fetch(
       `${base}/recommend/${encodeURIComponent(req.params.id)}?limit=${limit}`,
-      { signal: AbortSignal.timeout(10000) }
+      // Allow a free Render recommendation service time to wake from sleep.
+      { signal: AbortSignal.timeout(60000) }
     );
     const data = await response.json();
     if (!response.ok) return res.status(response.status).json(data);
@@ -152,6 +153,6 @@ app.get("/api/recommendations/:id", async (req, res) => {
       });
   }
 });
-app.listen(port, () =>
+app.listen(port, "0.0.0.0", () =>
   console.log(`Product API listening on http://localhost:${port}`)
 );
